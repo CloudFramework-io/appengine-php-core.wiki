@@ -19,11 +19,12 @@ A 'config.json' file is required in the document-root of the project. The follow
 
 ## Conditionals Vars
 These are 'if' vars that only execute what is inside if the condition is true.
+
 ### if the {subpath} is part of the url..
 * "inurl:{subpath}":{..vars will be read..}
 * "notinurl:{subpath}":{..vars will be read..}
 
-### if  are in production or in development
+### if am in production or in development
 * "development: Only it will work in development":{..vars will be read..}
 * "production: Only it will work in production":{..vars will be read..}
 
