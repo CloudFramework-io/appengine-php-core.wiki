@@ -13,3 +13,10 @@ A 'config.json' file is required in the document-root of the project. The follow
   }
 }
 ```
+## General Vars
+* "--":"Comment" //use this t write comments
+* "webapp: Default dir of the webapp":"/webapp"
+
+## Localizaton Vars
+  "LocalizatonAllowedLangs":"es,en",
+  "LocalizatonDefaultLang":"en"
