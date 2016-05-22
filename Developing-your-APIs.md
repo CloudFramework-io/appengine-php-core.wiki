@@ -13,3 +13,16 @@ When you want to offer an End.point {your_server}/h/api/**{end-point}**, CloudFr
 * $core->config->get('webapp').'/api/h/{end-point}.php';
 
 But if you want to store the API files in other directory, you can create an [config var in config.json indicating other directory.](/CloudFramework-io/appengine-php-core/wiki/config.json#api-vars) call {{apiPath}} 
+
+# Basic structure of an API
+To create an End-point you will create a .php file containing an extended class of RESTful class.
+```
+<?php
+class API extends RESTful
+{
+    function main()
+    {
+        $this->addReturnData('OK');
+    }
+}
+```
