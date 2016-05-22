@@ -56,7 +56,11 @@ Examples:
 
 ## API Vars
 You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api/h**, except if you indicate the config var {{apiPath}}
+
+Here you can find some examples:
 ```
-"apiPath":"gs://bucket/dir", 
+"apiPath":"gs://{bucket}/dir", 
 "apiPath":"{{rootPath}}/dir/api", 
 ```
+If you want to use an End-point from a bucket (gs://) don't forget to include in php.ini the directive:
+* google_app_engine.allow_include_gs_buckets = "{bucket}"
