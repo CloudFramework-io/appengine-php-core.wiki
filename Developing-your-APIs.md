@@ -9,4 +9,5 @@ Of course, you can create an API in whatever URL you desire, but this specific U
 To know if CloudFrameWork is well installed you can try to access: **{your_server}/h/api/_version**
 
 # Directories to create your End-points
-When you want to offer an End.point {your_server}/h/api/**{end-point}**, CloudFrameWork will looking for a php file **{end-point}.php**. By default this have to stored under {{webapp}}/api/h/{end-point}.php
+When you want to offer an End.point {your_server}/h/api/**{end-point}**, CloudFrameWork will looking for a php file **{end-point}.php**. By default this have to stored under:
+* {{webapp}}/api/h/{end-point}.php
