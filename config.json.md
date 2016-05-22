@@ -17,6 +17,12 @@ A 'config.json' file is required in the document-root of the project. The follow
   * "--":"Comment" //use this t write comments
   * "webapp: Default dir of the webapp":"/webapp" // put the {dirname} you want to use.
 
+## Substitution tags
+You can use inside the values substitutions tags to be replaced before evaluation:
+* {{rootPath}} = Document Root of the project
+* {{appPath}} = Path including {{webapp}}
+* {{confVar:{var}}} = get a config var previously assigned
+
 ## Conditionals Vars
 These are 'if' vars that only execute what is inside if the condition is true.
 
@@ -24,7 +30,7 @@ These are 'if' vars that only execute what is inside if the condition is true.
 * "inurl:{subpath}":{..vars will be read..}
 * "notinurl:{subpath}":{..vars will be read..}
 
-### if am in production or in development
+### if I am in production or in development
 * "development: Only it will work in development":{..vars will be read..}
 * "production: Only it will work in production":{..vars will be read..}
 
@@ -46,4 +52,10 @@ Examples:
  "development: only for development":{
    "redirect:": [{"/":"/h/api/_version"},"*":"/error.php"]
  }
+```
+
+## API Vars
+```
+"pathAPI":"gs://bucket/dir", 
+"pathAPI":"{{rootPath}}/dir/api", 
 ```
