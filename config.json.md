@@ -20,3 +20,7 @@ A 'config.json' file is required in the document-root of the project. The follow
 ## Localizaton Vars
   * "LocalizatonAllowedLangs":"es,en",
   * "LocalizatonDefaultLang":"en"
+
+## Redirect array paths
+Some times you want to redirect from one route to other. Use, arrays of source:dest..
+* "redirect:": [{"/":"/h/api/_version"}]
