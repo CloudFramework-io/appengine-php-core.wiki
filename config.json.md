@@ -22,7 +22,9 @@ These are 'if' vars that only execute what is inside if the condition is true.
 ## if the {subpath} is part of the url..
 * "inurl:{subpath}":{..vars will be read..}
 * "notinurl:{subpath}":{..vars will be read..}
-
+## if  are in productoin or in develpment
+* "development: Only it will work in development":{..vars will be read..}
+* "production: Only it will work in production":{..vars will be read..}
 ## Localizaton Vars
   * "LocalizatonAllowedLangs":"es,en",
   * "LocalizatonDefaultLang":"en"
