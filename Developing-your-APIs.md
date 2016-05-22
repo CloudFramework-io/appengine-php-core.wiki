@@ -17,6 +17,7 @@ But if you want to store the API files in other directory, you can create an [co
 # Basic structure of an API
 To create an End-point you will create a .php file containing an extended class of RESTful class.
 ```
+file: {{apiPath}}/ok.php
 <?php
 class API extends RESTful
 {
@@ -24,5 +25,18 @@ class API extends RESTful
     {
         $this->addReturnData('OK');
     }
+}
+```
+This example will return:
+```
+calling: {your server}/h/api/ok
+{
+"success": true,
+"status": 200,
+"url": "{your server}/h/api/ok",
+"method": "GET",
+"data": "OK",
+"_totTime": "0.03309 secs",
+"_totMemory": "1.06379 Mb"
 }
 ```
