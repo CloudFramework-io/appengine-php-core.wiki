@@ -12,3 +12,4 @@ If $dest=='' Then
 If $dest!='' Then
  if the current URL == $url then redirect to $dest
 ```
+_The redirection pass the GET vars.. ?var1=value1&var2=value2..._
