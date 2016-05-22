@@ -21,6 +21,6 @@ A 'config.json' file is required in the document-root of the project. The follow
   * "LocalizatonAllowedLangs":"es,en",
   * "LocalizatonDefaultLang":"en"
 
-## Redirect array paths
+## Redirect array paths "redirect:":[]
 Some times you want to redirect from one route to other. Use, arrays of source:dest..
-* "redirect:": [{"/":"/h/api/_version"},{..}]
+* "redirect: Use array of redirectors": [{"/":"/h/api/_version"},{..}]
