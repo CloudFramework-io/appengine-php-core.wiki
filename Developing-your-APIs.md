@@ -12,4 +12,4 @@ To know if CloudFrameWork is well installed you can try to access: **{your_serve
 When you want to offer an End.point {your_server}/h/api/**{end-point}**, CloudFrameWork will looking for a php file **{end-point}.php**. By default this have to stored under:
 * $core->config->get('webapp').'/api/h/{end-point}.php';
 
-But if you want to store the API files in other directory, you can create an [config var in config.json indicating other directory.](/CloudFramework-io/appengine-php-core/wiki/config.json#api-vars){{apiPath}} 
+But if you want to store the API files in other directory, you can create an [config var in config.json indicating other directory.](/CloudFramework-io/appengine-php-core/wiki/config.json#api-vars) call {{apiPath}} 
