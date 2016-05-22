@@ -17,6 +17,12 @@ A 'config.json' file is required in the document-root of the project. The follow
   * "--":"Comment" //use this t write comments
   * "webapp: Default dir of the webapp":"/webapp" // put the {dirname} you want to use.
 
+## Conditionals Vars
+These are 'if' vars that only execute what is inside if the condition is true.
+## if the {subpath} is part of the url..
+* "inurl:{subpath}":{..vars will be read..}
+* "notinurl:{subpath}":{..vars will be read..}
+
 ## Localizaton Vars
   * "LocalizatonAllowedLangs":"es,en",
   * "LocalizatonDefaultLang":"en"
