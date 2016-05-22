@@ -7,3 +7,6 @@ CloudFrameWork focus its first objective to facilitate the creation of RESTFull 
 Of course, you can create an API in whatever URL you desire, but this specific URLs have been designed to work with as less effort as possible.
 
 To know if CloudFrameWork is well installed you can try to access: **{your_server}/h/api/_version**
+
+# Directories to create your End-points
+When you want to offer an End.point **{your_server}/h/api/{end-point}**, CloudFrameWork will looking for a php file {end-point}.php
