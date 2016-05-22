@@ -55,7 +55,8 @@ Examples:
 ```
 
 ## API Vars
+You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api/h**, except if you indicate the config var {{apiPath}}
 ```
-"pathAPI":"gs://bucket/dir", 
-"pathAPI":"{{rootPath}}/dir/api", 
+"apiPath":"gs://bucket/dir", 
+"apiPath":"{{rootPath}}/dir/api", 
 ```
