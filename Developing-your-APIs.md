@@ -10,4 +10,4 @@ To know if CloudFrameWork is well installed you can try to access: **{your_serve
 
 # Directories to create your End-points
 When you want to offer an End.point {your_server}/h/api/**{end-point}**, CloudFrameWork will looking for a php file **{end-point}.php**. By default this have to stored under:
-* {{webapp}}/api/h/{end-point}.php
+* $core->config->get('webapp').'/api/h/{end-point}.php';
