@@ -53,7 +53,18 @@ Examples:
    "redirect:": [{"/":"/h/api/_version"},"*":"/error.php"]
  }
 ```
+## CloudService Vars
+If you want to use, as a client, external services created with CloudFrameWork, you have to set Id and Secret provided from the service.
+* "CloudServiceId": "xxIDxx",
+* "CloudServiceSecret": "xxxxxxxSECRETxxxxxxx"
 
+If you want provide access to your services as a server you have to create special config vars with this sintax.
+* "CLOUDFRAMEWORK-ID-xxIDxx": {
+    "secret": "xxxxxxxSECRETxxxxxxx",
+    "other vars":"other values",..
+  }
+
+After this you can use methods like $core->security->checkCloudFrameWorkSecurity(), etc..
 ## Google Vars
 The integration with Google requires to know the Credentials. The Variables that CloudFrameWork expect are:
 * "GoogleClientAPICredential": "Get you server credentials here to user services like maps"
