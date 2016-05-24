@@ -54,6 +54,25 @@ Examples:
  }
 ```
 
+## Google Vars
+The integration with Google requires to know the Credentials. The Variables that CloudFrameWork expect are:
+* "GoogleClientAPICredential": "Get you server credentials here to user services like maps"
+* "GoogleServerAPICredential": "Get you server credentials here to use services like Google translatio"
+* "GoogleOauth": true, // If you want to activate Oauth with Google
+* "GoogleOauth_CLIENT_ID": "XXXXXXXX.apps.googleusercontent.com",
+* "GoogleOauth_CLIENT_SECRET": "XXXXXXXXX",
+* "GoogleOauth_SCOPE": [
+      "https://www.googleapis.com/auth/plus.me",
+      "https://www.googleapis.com/auth/drive",
+      "https://www.googleapis.com/auth/plus.circles.read",
+      "https://www.googleapis.com/auth/plus.stream.write",
+      "https://www.googleapis.com/auth/plus.stream.read",
+      "https://www.googleapis.com/auth/plus.media.upload",
+      "email",
+      "profile"
+    ],
+
+
 ## API Vars
 You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api/h**, except if you indicate the config var **{{apiPath}}**
 
