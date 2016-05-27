@@ -17,10 +17,10 @@ A 'config.json' file is required in the document-root of the project. The follow
   * "--":"Comment" //use this t write comments
   * "webapp: Default dir of the webapp":"/webapp" // put the {dirname} you want to use.
 
-## System Passord
+## System Password
   * "SystemPassword": "{Encrypted Password}"
 
-Encrypted password to have access certain cloudframework services remotely.. like to see current config values.. You can use [https://cloudframework.io/h/api/_crypt?s={your password}](https://cloudframework.io/h/api/_crypt?s={your password}) to generate an encrypted password.
+Encrypted password to have access certain cloudframework services remotely.. You can use [https://cloudframework.io/h/api/_crypt?s={your password}](https://cloudframework.io/h/api/_crypt?s={your password}) to generate an encrypted password.
 
 ## Substitution tags
 You can use inside the values substitutions tags to be replaced before evaluation:
