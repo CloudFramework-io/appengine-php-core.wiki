@@ -98,12 +98,12 @@ The integration with Google requires to know the Credentials. The Variables that
 
 
 ## API Vars
-You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api**, except if you indicate the config var **{{apiPath}}**
+You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api**, except if you indicate the config var **{{pathAPI}}**
 
 Here you can find some examples:
 ```
-"apiPath":"gs://{bucket}/dir", 
-"apiPath":"{{rootPath}}/dir/api", 
+"pathAPI":"gs://{bucket}/dir", 
+"pathAPI":"{{rootPath}}/dir/api", 
 ```
 If you want to use an End-point from a bucket (gs://) don't forget to include in php.ini the directive:
 * google_app_engine.allow_include_gs_buckets = "{bucket}"
