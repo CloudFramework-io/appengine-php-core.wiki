@@ -98,7 +98,7 @@ The integration with Google requires to know the Credentials. The Variables that
 
 
 ## API Vars
-You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api/h**, except if you indicate the config var **{{apiPath}}**
+You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api**, except if you indicate the config var **{{apiPath}}**
 
 Here you can find some examples:
 ```
