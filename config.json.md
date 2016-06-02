@@ -37,9 +37,12 @@ You can use inside the values substitutions tags to be replaced before evaluatio
 These are 'if' vars that only execute what is inside if the condition is true.
 
 ### if the {subpath} is part of the url..
-* "inurl:{subpath}":{..vars will be read..}
-* "notinurl:{subpath}":{..vars will be read..}
-
+* "url:{subpath}":{..vars will be read..}  // subpath is queal to url
+* "noturl:{subpath}":{..vars will be read..} // subpath is not equalto url
+* "inurl:{subpath}":{..vars will be read..}  // subpath is contained in the url
+* "notinurl:{subpath}":{..vars will be read..} // subpath is not contained in the url
+* "beginurl:{subpath}":{..vars will be read..} // the url starts with subpath 
+* "notbeginurl:{subpath}":{..vars will be read..} // the url does not starts with subpath 
 ### if I am in production or in development
 * "development: Only it will work in development":{..vars will be read..}
 * "production: Only it will work in production":{..vars will be read..}
