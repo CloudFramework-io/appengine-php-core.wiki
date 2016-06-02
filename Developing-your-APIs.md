@@ -40,3 +40,6 @@ calling: {your server}/h/api/ok
 "_totMemory": "1.06379 Mb"
 }
 ```
+# Methods for your API
+Here you can use:
+## checkMethod
