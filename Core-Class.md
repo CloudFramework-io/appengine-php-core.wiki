@@ -4,7 +4,7 @@ The main Class and other basic classes are hosted in Core.php file. Core include
 This Core class normally is accessed as `$this->core` and core includes several objects
 
 Those objects are:
- * $this->__p  = new Performance();
+ * $this->core->__p  = new Performance();
  * $this->core->session  = new Session();
  * $this->core->system  = new System($root_path);
  * $this->core->logs  = new Loggin();
