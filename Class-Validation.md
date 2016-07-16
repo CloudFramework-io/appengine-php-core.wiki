@@ -35,9 +35,11 @@ if(!$dv->validateModel($models['FormValidationModel'],$data,$dictionaries,true))
 }
 ```
 ## validateModel method
-`DataValidation::validateModel(array Model,array Data $data,array $dictionaries=null,$all=true))`
+```
+DataValidation::validateModel(array Model,array Data $data,array $dictionaries=null,$all=true))
+```
 
-If `all` is `false`, the validation only will be applied for those fields that exist in $data or those that are `mandatory` in the model.
+If `all` is `false`, the validation only will be applied for those fields that exist in $data or for those that are `mandatory` in the model.
 
 ## Types for validations
 Each field has to define a 'type' attribute with the following types: `"string", "integer", "model", "json", "name", "ip", "url", "email", "phone", "zip", "keyname", "date", "datetime", "datetimetz", "currency", "boolean", "array", "float"`
