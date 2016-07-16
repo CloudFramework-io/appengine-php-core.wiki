@@ -34,8 +34,9 @@ if(!$dv->validateModel($models['FormValidationModel'],$data,$dictionaries,true))
     echo "error in field ".$dv->field.": ". $dv->errorMsg;
 }
 ```
-## validateModel
-`validateModel(array Model,array Data $data,array $dictionaries=null,$all=true))`
+## validateModel method
+`DataValidation::validateModel(array Model,array Data $data,array $dictionaries=null,$all=true))`
+
 If `all` is `false`, the validation only will be applied for those fields that exist in $data or those that are `mandatory` in the model.
 
 ## Types for validations
