@@ -33,16 +33,27 @@ You can use inside the values substitutions tags to be replaced before evaluatio
 * {{appPath}} = Path including {{webapp}}
 * {{confVar:{var}}} = get a config var previously assigned
 
-## Conditionals Vars
+# Assignation tags
+Those tags allow to assign values to the framework.
+# "set:{varname}":"{values}"
+Allow to assign a config var {varname} accesible for other part of the code
+
+# Conditional Tags
 These are 'if' vars that only execute what is inside if the condition is true.
 
-### if the {subpath} is part of the url..
+## About domain
+* "indomain:{subpath}":{..vars will be read..}  // subpath is included in the domain
+* "notindomain:{subpath}":{..vars will be read..} // subpath is not included in the domain
+* "domain:{subpath}":{..vars will be read..} // subpath is equal to domain
+
+## About URL
 * "url:{subpath}":{..vars will be read..}  // subpath is queal to url
 * "noturl:{subpath}":{..vars will be read..} // subpath is not equalto url
 * "inurl:{subpath}":{..vars will be read..}  // subpath is contained in the url
 * "notinurl:{subpath}":{..vars will be read..} // subpath is not contained in the url
 * "beginurl:{subpath}":{..vars will be read..} // the url starts with subpath 
 * "notbeginurl:{subpath}":{..vars will be read..} // the url does not starts with subpath 
+
 ### if I am in production or in development
 * "development: Only it will work in development":{..vars will be read..}
 * "production: Only it will work in production":{..vars will be read..}
