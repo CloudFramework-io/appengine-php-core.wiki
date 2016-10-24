@@ -9,7 +9,7 @@ All the localizations are stored in JSON files that you can create by yourself. 
 An example in `config.json':
 ```
   "production: For Prod env.": {
-    "twigCachePath":"gs://{google-bucket}/cache/localize"
+    "localizeCachePath":"gs://{google-bucket}/cache/localize"
   },
   "development: For dev env.": {
     "localizeCachePath":"{{rootPath}}/buckets/tmp/cache/localize"
