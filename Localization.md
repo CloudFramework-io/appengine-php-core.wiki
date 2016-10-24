@@ -6,13 +6,22 @@ All the localizations are stored in JSON files that you can create by yourself. 
 
 * localizeCachePath
 
-Un example in `config.json':
+An example in `config.json':
 ```
   "production: For Prod env.": {
-    "twigCachePath":"gs://europe-bloombees/cache/localize"
+    "twigCachePath":"gs://{google-bucket}/cache/localize"
   },
   "development: For dev env.": {
     "localizeCachePath":"{{rootPath}}/buckets/tmp/cache/localize"
   }
 ```
 
+An example in php:  
+```
+if($this->core->is->development())
+    $this->core->config->set('localizeCachePath', $this->core->system->root_path.'/buckets/tmp/cache/localize');
+else
+    $this->core->config->set('localizeCachePath', 'gs://{google-bucket}/cache/localize');
+```
+
+Where {google-bucket} is the the name of the [bucket](https://cloud.google.com/storage/docs/creating-buckets)
