@@ -6,3 +6,13 @@ All the localizations are stored in JSON files that you can create by yourself. 
 
 * localizeCachePath
 
+Un example in `config.json':
+```
+  "production: For Prod env.": {
+    "twigCachePath":"gs://europe-bloombees/cache/localize"
+  },
+  "development: For dev env.": {
+    "localizeCachePath":"{{rootPath}}/buckets/tmp/cache/localize"
+  }
+```
+
