@@ -30,3 +30,5 @@ Where {google-bucket} is the the name of the Google [bucket](https://cloud.googl
 * LocalizatonDefaultLang: set the default lang for localization (by default 'en')
 * LocalizatonAllowedLangs: set what other languages are allowed (by default `empty`)
 
+## Testing you localization environment
+browse into: `http://localhost:{port}/h/api/_test?Localization` to see if how is configured your environment.
