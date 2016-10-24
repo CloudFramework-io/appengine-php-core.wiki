@@ -24,4 +24,9 @@ else
     $this->core->config->set('localizeCachePath', 'gs://{google-bucket}/cache/localize');
 ```
 
-Where {google-bucket} is the the name of the [bucket](https://cloud.google.com/storage/docs/creating-buckets)
+Where {google-bucket} is the the name of the Google [bucket](https://cloud.google.com/storage/docs/creating-buckets) to store the info.
+
+## Other config variables
+* LocalizatonDefaultLang: set the default lang for localization (by default 'en')
+* LocalizatonAllowedLangs: set what other languages are allowed (by default `empty`)
+
