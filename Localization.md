@@ -1,7 +1,7 @@
 ## Configure your localizations.
-All the localizations are stored in JSON files that you can create by yourself. The **path** where those JSON files will be stores has to be defined in `config.json` or by a `$this->core->config->set();` php method. The var is called:
+All the localizations are stored in JSON files that you can create by yourself. The **path** where those JSON files will be stored has to be defined in `config.json` or by a `$this->core->config->set();` php call. The var is called:
 
-* localizeCachePath
+* localizeCachePath: the path has to be writable.
 
 An example in `config.json':
 ```
@@ -24,8 +24,19 @@ else
 Where {google-bucket} is the the name of the Google [bucket](https://cloud.google.com/storage/docs/creating-buckets) to store the info.
 
 ## Other config variables
-* LocalizatonDefaultLang: set the default lang for localization (by default 'en')
-* LocalizatonAllowedLangs: set what other languages are allowed (by default `empty`)
+* localizatonDefaultLang: set the default lang for localization (by default 'en')
+* localizatonAllowedLangs: set what other languages are allowed (by default `empty`)
+
+# Using localization
+## The language activated
+The localization is based on the language defined by  `$this->core->config->getLang()`. 
+
+## Using localization in PHP
+The way to use localization is made through the object `$this->core->localization`:
+
+* `$this->core->localization->get($log_file,$tag)` show the $tag stored in {LANG}_Core_{$log_file}.json file
+* `$this->core->localization->set($log_file,$tag,$conent)` store $content using the $tag in {LANG}_Core_{$log_file}.json file
+
 
 ## Testing you localization environment
 browse into: `http://localhost:{port}/h/api/_test?Localization` to see the configuration is right.
