@@ -26,10 +26,19 @@ Where {google-bucket} is the the name of the Google [bucket](https://cloud.googl
 ## Other config variables
 * `localizatonDefaultLang`: set the default lang for localization (in empty the default is 'en')
 * `localizatonAllowedLangs`: set what other languages are allowed (by default `empty` or string '{lang1},{lang2}')
+* `localizatonFieldParamName`: set the field allowed to change the language by URL
 
 # Using localization
 ## The language activated
 The localization is based on the language defined by  `$this->core->config->getLang()`. This value can be change by `$this->core->config->setLang($lang)`. This last method can be affected by `localizatonAllowedLangs` config var.
+
+## Change the lang by URL
+
+If you want to allow to change the lang by a parameter passed in a URL you have to define the name of the variable in: `localizatonFieldParamName`. An example in `config.json':
+```
+    "localizatonFieldParamName":"lang"
+```
+If in a web page and you pass the variable, the system will execute `$this->core->config->setLang($_GET[$this->core->config->get('localizatonFieldParamName')])`.
 
 ## Using localization in PHP
 The way to use localization in php we will use object `$this->core->localization`:
