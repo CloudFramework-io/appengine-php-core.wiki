@@ -51,7 +51,7 @@ The way to use localization in php we will use object `$this->core->localization
 
 ## Testing you localization environment
 * browse into: `http://localhost:{port}/h/api/_test?Localization` to see if the configuration is right.
-* if you have defined `localizatonFieldParamName` try passing &{localizatonFieldParamName}=es
+* if you have defined `localizatonFieldParamName` try passing `&{localizatonFieldParamName}={lang}`
 
 # Localize your contents (not only translate them)
 Localize contents is better than translate, and CloudFrameWork helps on it connecting with external services like WAPPLOCA.
