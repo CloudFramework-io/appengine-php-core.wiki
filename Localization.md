@@ -1,6 +1,3 @@
-## Localize your contents (not only translate them)
-Localize contents is better than translate, and CloudFrameWork helps on it connecting with external services like WAPPLOCA.
-
 ## Configure your localizations.
 All the localizations are stored in JSON files that you can create by yourself. The **path** where those JSON files will be stores has to be defined in `config.json` or by a `$this->core->config->set();` php method. The var is called:
 
@@ -32,3 +29,8 @@ Where {google-bucket} is the the name of the Google [bucket](https://cloud.googl
 
 ## Testing you localization environment
 browse into: `http://localhost:{port}/h/api/_test?Localization` to see the configuration is right.
+
+# Localize your contents (not only translate them)
+Localize contents is better than translate, and CloudFrameWork helps on it connecting with external services like WAPPLOCA.
+
+
