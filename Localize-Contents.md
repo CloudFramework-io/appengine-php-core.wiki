@@ -49,9 +49,15 @@ The way to use localization in php we will use object `$this->core->localization
 * `$this->core->localization->set($log_file,$tag,$content)` store $content using the $tag in `{$this->core->config->getLang()}_Core_{$log_file}.json` file
 
 
+### Caching the localization
+To avoid reading JSON files in every call, those files are cached by default. 
+
 ## Testing you localization environment
 * browse into: `http://localhost:{port}/h/api/_test?Localization` to see if the configuration is right.
 * if you have defined `localizatonFieldParamName` try passing `&{localizatonFieldParamName}={lang}`
+
+## Special params in an URL;
+* **_reloadDics**: refresh dictionaries reading from the json files instead to read from cache. This is useful when you are developing and you have changed contents in the .json files
 
 # Localize your contents (not only translate them)
 Localize contents is better than translate, and CloudFrameWork helps on it connecting with external services like WAPPLOCA.
