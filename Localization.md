@@ -24,8 +24,8 @@ else
 Where {google-bucket} is the the name of the Google [bucket](https://cloud.google.com/storage/docs/creating-buckets) to store the info.
 
 ## Other config variables
-* localizatonDefaultLang: set the default lang for localization (in empty the default is 'en')
-* localizatonAllowedLangs: set what other languages are allowed (by default `empty` or string '{lang1},{lang2}')
+* `localizatonDefaultLang`: set the default lang for localization (in empty the default is 'en')
+* `localizatonAllowedLangs`: set what other languages are allowed (by default `empty` or string '{lang1},{lang2}')
 
 # Using localization
 ## The language activated
@@ -34,8 +34,8 @@ The localization is based on the language defined by  `$this->core->config->getL
 ## Using localization in PHP
 The way to use localization in php we will use object `$this->core->localization`:
 
-* `$this->core->localization->get($log_file,$tag)` show the $tag stored in {$this->core->config->getLang()}_Core_{$log_file}.json file
-* `$this->core->localization->set($log_file,$tag,$content)` store $content using the $tag in {$this->core->config->getLang()}_Core_{$log_file}.json file
+* `$this->core->localization->get($log_file,$tag)` show the $tag stored in `{$this->core->config->getLang()}_Core_{$log_file}.json` file
+* `$this->core->localization->set($log_file,$tag,$content)` store $content using the $tag in `{$this->core->config->getLang()}_Core_{$log_file}.json` file
 
 
 ## Testing you localization environment
