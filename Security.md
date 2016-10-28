@@ -28,3 +28,6 @@ The Basic Authorization (user:password) can be configured under "authorizations"
 
 To get the encrypted password you can use the following service:
 * `https://cloud.bloombees.com/h/api/_crypt?s={your_password_in_plain_mode}` and you can copy/paste the result into the {encrypted_password}.
+Now you can test if the authorization is well configured calling:
+* `{host}/h/api/_test?_forceBasicAuth` and it will force your browser to ask for basic authorization.
+* `{host}/h/api/_test?_forceBasicAuth=0` to reset the authorization
