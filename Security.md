@@ -27,4 +27,4 @@ You can add in your /config.json the following var
 The Basic Authorization (user:password) can be configured under "authorizations" config var. You define the user and the password and also you can restrict what IPs can use this authorization. 
 
 To get the encrypted password you can use the following service:
-* https://cloud.bloombees.com/h/api/_crypt?s={your password in plain mode} and you can copy/paste the result into the {encrypted_password}.
+* `https://cloud.bloombees.com/h/api/_crypt?s={your_password_in_plain_mode}` and you can copy/paste the result into the {encrypted_password}.
