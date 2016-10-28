@@ -1,7 +1,7 @@
 CloudFramework-io has different layers of security depending the purpose you are looking for. Let's describe the different methods you can implement in a very easy way.
 
 # testing checkBasicAuthWithConfig
-You can check remotely the health of your Cloudframework-io App through the url: `{host}/h/api/_test`. When you are developing locally is not required any security but when you access into production ir requires a kind of security. If not the following message will appear:
+You can check remotely the health of your Cloudframework-io App through the url: `{host}/h/api/_test`. When you are developing locally is not required any security but when you access into production is required a kind of security. If not the following message will appear:
 ```
 {
     "success": false,
@@ -15,4 +15,16 @@ You can check remotely the health of your Cloudframework-io App through the url:
      ]
 }
 ```
-You can configure in your /config.json 
+You can add in your /config.json the following var
+```
+"authorizations": {
+   "{user}": {
+     "password":"{encrypted_password}",
+     "ips":"{* or ips separated by ,} "
+    }
+}
+```
+The Basic Authorization (user:password) can be configured under "authorizations" config var. You define the user and the password and also you can restrict what IPs can use this authorization. 
+
+To get the encrypted password you can use the following service:
+* https://cloud.bloombees.com/h/api/_crypt?s={your password in plain mode} and you can copy/paste the result into the {encrypted_password}.
