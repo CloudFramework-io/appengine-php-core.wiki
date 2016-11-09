@@ -27,6 +27,11 @@ A 'config.json' file is required in the document-root of the project. The follow
 
 Encrypted password to have access certain cloudframework services remotely.. You can use [https://cloudframework.io/h/api/_crypt?s={your password}](https://cloudframework.io/h/api/_crypt?s={your password}) to generate an encrypted password.
 
+## System Datastore spacename
+  * "DataStoreSpaceName": "{name of your spacename by default}"
+
+This var is used to read/create Datastore info from methods like: `$this->core->security->getDSToken` or `$this->core->security->setDSToken`.
+
 ## Substitution tags
 You can use inside the values substitutions tags to be replaced before evaluation:
 * {{rootPath}} = Document Root of the project
@@ -59,8 +64,8 @@ These are 'if' vars that only execute what is inside if the condition is true.
 * "production: Only it will work in production":{..vars will be read..}
 
 ## Localizaton Vars
-  * "LocalizatonAllowedLangs":"es,en",
-  * "LocalizatonDefaultLang":"en"
+  * "localizatonAllowedLangs":"es,en",
+  * "localizatonDefaultLang":"en"
 
 ## Redirect array paths "redirect:":[]
 Some times you want to redirect from one route to other. Use, a direct destination url or an arrays of source:dest..
