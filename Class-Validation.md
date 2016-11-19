@@ -1,5 +1,5 @@
 # Validation Class
-This class allows to validate information passed an array model for the validation. The normal way is to keep the models en JSON Files and use them for the validations.
+This class allows to validate information (even to transform it) taking an array `$model` for the validation and an array `$data` with information to validate it. The normal way is to keep the models en JSON Files and use them for the validations.
 
 
 Example of Coding:
