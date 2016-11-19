@@ -39,9 +39,9 @@ if(!$dv->validateModel($models['FormValidationModel'],$data,$dictionaries,true))
 DataValidation::validateModel(array $mode,array &$data,array $dictionaries=null,$all=true))
 ```
 
-* if `all` is `true`,  the validation will be applied for those fields that exist in $model allowing missing fields in $data if those fields have `optional` in validation.
+* if `$all` is `true`,  the validation will be applied for those fields that exist in $model allowing missing fields in $data if those fields have `optional` in validation.
 
-* If `all` is `false`, the validation only will be applied for those fields that exist in $data or for those that are `mandatory` in the model.
+* If `$all` is `false`, the validation only will be applied for those fields that exist in $data or for those that are `mandatory` in the model.
 
 
  or for those that are `mandatory` in the model
