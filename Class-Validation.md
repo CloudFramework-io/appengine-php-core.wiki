@@ -42,7 +42,29 @@ DataValidation::validateModel(array Model,array Data $data,array $dictionaries=n
 If `all` is `false`, the validation only will be applied for those fields that exist in $data or for those that are `mandatory` in the model.
 
 ## Types for validations
-Each field has to define a 'type' attribute with the following types: `"string", "integer", "model", "json", "name", "ip", "url", "email", "phone", "zip", "keyname", "date", "datetime", "datetimetz", "currency", "boolean", "array", "float"`
+Each field has to define a 'type' attribute with the following types: 
+```
+    case "string": return is_string($data);
+    case "integer": if(strval(intval($data))===strval($data)) $data=intval($data);return is_integer($data);
+    case "float": if(strval(floatval($data))===strval($data)) $data=floatval($data);return is_float($data);
+    case "model": return is_array($data) && !empty($data);
+    case "json": return is_string($data) && is_object(json_decode($data));
+    case "name": return $this->validateName($key,$data);
+    case "ip": return filter_var($data,FILTER_VALIDATE_IP);
+    case "url": return filter_var($data,FILTER_VALIDATE_URL);
+    case "email": return is_string($data) && $this->validateEmail($key,"email",$data);
+    case "emails": return is_array($data) && $this->validateEmail($key,"email",$data);
+    case "phone": return is_string($data);
+    case "zip": return is_string($data);
+    case "keyname": return is_string($data);
+    case "date": return $this->validateDate($data);
+    case "datetime": return $this->validateDateTime($data);
+    case "datetimeiso": return $this->validateDateTimeISO($data);
+    case "currency": return is_float($data);
+    case "boolean": return is_bool($data);
+    case "array": return is_array($data);
+    case "list": return is_array($data);
+```
 
 If we need to define a submodel the `type` to use is `model` and the submodel will be defined in the attribute `fields`.
 
