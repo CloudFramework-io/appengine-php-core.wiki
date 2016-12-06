@@ -21,6 +21,16 @@ A 'config.json' file is required in the document-root of the project. The follow
   * "--":"Comment" //use this t write comments
   * "webapp: Default dir of the webapp":"/webapp" // put the {dirname} you want to use.
 
+## System Password
+  * "SystemPassword": "{Encrypted Password}"
+
+Encrypted password to have access certain cloudframework services remotely.. You can use [https://cloudframework.io/h/api/_crypt?s={your password}](https://cloudframework.io/h/api/_crypt?s={your password}) to generate an encrypted password.
+
+## Decryption Password
+  * "DecryptionPassword": "{Password}"
+
+Used for the method: `$core->security->encrypt($text)` && `$core->security->decrypt($text)`. Be careful encrypting information with a `DecryptionPassword` value and changing it after..
+
 ## Assignation tags
 Those tags allow to assign values to the framework.
 * "set:{varname}":"{values}"
@@ -32,10 +42,7 @@ You can use inside the values substitutions tags to be replaced before evaluatio
 * {{appPath}} = Path including {{webapp}}
 * {{confVar:{var}}} = get a config var previously assigned
 
-## System Password
-  * "SystemPassword": "{Encrypted Password}"
 
-Encrypted password to have access certain cloudframework services remotely.. You can use [https://cloudframework.io/h/api/_crypt?s={your password}](https://cloudframework.io/h/api/_crypt?s={your password}) to generate an encrypted password.
 
 ## System Datastore spacename
   * "DataStoreSpaceName": "{name of your spacename by default}"
