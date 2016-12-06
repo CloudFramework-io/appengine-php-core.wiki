@@ -1,4 +1,4 @@
-Welcome to the appengine-php-core wiki! The framework created to develop amazing project over Google Appengine and other platforms.
+Welcome to the appengine-php-core wiki! The framework created to develop amazing projects over Google Appengine and other platforms.
 
 # Introduction
 This framework is the result of more than 15 years of experience working in more that 1200 projects. The structure and the implementation may be is not following the standards of the industry in different ways, but there is a reason. **Some time follow the tendency is a big mistake**. 
