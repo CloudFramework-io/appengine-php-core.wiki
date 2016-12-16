@@ -1,5 +1,22 @@
 Welcome to the appengine-php-core wiki! The framework created to develop amazing projects over Google Appengine and other platforms.
 
+Add the following `composer.json` to include this framework:
+
+```
+{
+  "name": "your project",
+  "description": "your description",
+  "repositories": [
+    { "type": "git", "url": "https://github.com/CloudFramework-io/appengine-php-core.git"}
+  ],
+  "require": {
+    "cloudframework-io/appengine-php-core": "dev-master"
+  }
+  "minimum-stability": "dev"
+}
+
+```
+
 # Introduction
 This framework is the result of more than 15 years of experience working in more that 1200 projects. The structure and the implementation maybe is not following the standards of the industry in different ways, but there is a reason. **Some time follow the tendency is a big mistake**. 
 
