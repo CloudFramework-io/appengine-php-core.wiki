@@ -16,6 +16,30 @@ Add the following `composer.json` to include this framework:
 }
 
 ```
+* Execute: `php composer.phar install``
+* Modify app.yaml with:
+
+```
+# Serve images as static resources.
+- url: /(.+\.(gif|png|jpg|css|ico|txt|htm|js|ttf|woff|woff2|etc|svg))$
+  static_files: \1
+  upload: .+\.(gif|png|jpg|css|ico|txt|htm|js|ttf|woff|woff2|etc|svg)$
+  application_readable: true
+  secure: optional
+
+- url: /(.+)$
+  script: vendor/cloudframework-io/appengine-php-core/src/dispatcher.php
+  secure: always
+``` 
+
+Now you need also to create `config.json`
+```
+"webapp: Default dir of the webapp":"/webapp",
+"menu: public pages": [
+    {"path":"/test","logic":"test.php","template":"test.php"}
+  ]
+```
+It will specify your first test program looking the files inside <DocumentRoot>/webapp/logic/test.php and also will include the template <DocumentRoot>/webapp/template/test.php
 
 # Introduction
 This framework is the result of more than 15 years of experience working in more that 1200 projects. The structure and the implementation maybe is not following the standards of the industry in different ways, but there is a reason. **Some time follow the tendency is a big mistake**. 
