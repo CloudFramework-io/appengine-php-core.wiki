@@ -2,7 +2,7 @@ One of the necessities nowadays is to connect with external API services or retr
 
 The solution in CloudFramework-io is `$this->core->request` object and it solves many of your necessities for GET, POST, PUT, DELETE calls..
 
-Then you will user `->get`, `->post` etc.. methods but also `->get_json_decode`, `->post_json_decode` etc.. can be used if you want a transformed result into an array.
+Then you will use `->get`, `->post` etc.. methods but also `->get_json_decode`, `->post_json_decode` etc.. can be used if you want a transformed result into an array.
 
 ## Common vars
 * `$data` is an array [$key1=>$value1, $key2=>$value2] to send in the call as data
@@ -24,3 +24,16 @@ Then you will user `->get`, `->post` etc.. methods but also `->get_json_decode`,
 ## DELETE
 * `(string) $this->core->request->delete($rute, $extra_headers = null);`
 Delete method does not allow to send data.
+
+## Error control
+After a call you can as control de error:
+```
+if($this->core->request->error) {
+    return($this->core->request->errorMsg);
+}
+```
+
+## Access Response Headers
+Some times you need to access the responded headers.
+* (Array) $this->core->request->responseHeaders
+* (String|null) $this->core->request->getResponseHeader('header to search');
