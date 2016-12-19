@@ -7,5 +7,5 @@ Basic Checks:
 
 ### _codes 
 
-Set here the list of error codes for the endpoints
+Set here the list of error codes for the service
 
