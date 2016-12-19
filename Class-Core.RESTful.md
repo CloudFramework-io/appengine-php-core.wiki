@@ -22,3 +22,8 @@ Set the headers for ajax connections:
 ### checkMethod($methods, $msg)
 
 Checks if method/s are supported.
+
+### useFunction($method)
+
+Excute a method if $method (name of the method) is defined.
+
