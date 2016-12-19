@@ -1,9 +1,9 @@
 ### main 
 Basic Checks:
-- Allow Ajax calls: `$this->sendCorsHeaders();` (RESTful)
-- Set available methods:`if(!$this->checkMethod('GET,POST')) return;` (RESTful)
+- Allow Ajax calls: `$this->sendCorsHeaders();` ([RESTful](https://github.com/CloudFramework-io/appengine-php-core/wiki/Class-Core.RESTful))
+- Set available methods:`if(!$this->checkMethod('GET,POST')) return;` ([RESTful](https://github.com/CloudFramework-io/appengine-php-core/wiki/Class-Core.RESTful))
 - Check Security: `$this->checkSecurity(true)` (BBAPI)
-- Redirect to specific EndPoint: `$this->useFunction('ENDPOINT_'.$this->params[0])` (RESTful)
+- Redirect to specific EndPoint: `$this->useFunction('ENDPOINT_'.$this->params[0])` ([RESTful](https://github.com/CloudFramework-io/appengine-php-core/wiki/Class-Core.RESTful))
 
 ### _codes 
 
