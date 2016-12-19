@@ -12,3 +12,10 @@ URL Split to get:
 - API service: `$this->service`
 - API service params: `$this->serviceParam`
 
+### sendCorsHeaders($methods, $origin)
+
+Set the headers for ajax connections:
+- Origin: identify and set it.
+- Methods: set allowed methods (default: GET,POST,PUT).
+- Headers: list of allowed headers to be sent.
+
