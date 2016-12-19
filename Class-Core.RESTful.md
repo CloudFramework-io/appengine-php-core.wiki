@@ -19,6 +19,6 @@ Set the headers for ajax connections:
 - Methods: set allowed methods (default: GET,POST,PUT).
 - Headers: list of allowed headers to be sent.
 
-### checkMethod($methods, $msg )
+### checkMethod($methods, $msg)
 
 Checks if method/s are supported.
