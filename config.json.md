@@ -50,13 +50,15 @@ You can use inside the values substitutions tags to be replaced before evaluatio
 This var is used to read/create Datastore info from methods like: `$this->core->security->getDSToken` or `$this->core->security->setDSToken`.
 
 ## API Vars
-You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api**, except if you indicate the config var **{{pathAPI}}**
+You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api**, if the End-point is not found you can specify an extra route with the config var **{{pathAPI}}**
 
 Here you can find some examples:
 ```
 "pathAPI":"gs://{bucket}/dir", 
 "pathAPI":"{{rootPath}}/dir/api", 
 ```
+If the End-point exists in both paths (**{{appPath}}/api** and **{{pathAPI}}**) **{{appPath}}/api** will be used.
+
 If you want to use an End-point from a bucket (gs://) don't forget to include in php.ini the directive:
 * google_app_engine.allow_include_gs_buckets = "{bucket}"
 
