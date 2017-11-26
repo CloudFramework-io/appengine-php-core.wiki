@@ -13,10 +13,10 @@ A 'config.json' file is required in the document-root of the project. The follow
 }
 ```
 ## Core Initial Vars
-  * "core_api_url":"/h/api" // What is the url considered as an api
+  * "core.dispatch.headers": {"header-var":"header value"} // allow to add in the response the headers defined (in all calls)
+  * "core.api.path":["/h/api"], // What are the urls considered as an api end-point
   * "wapploca_api_url":"https://wapploca.org/h/api/wapploca",
   * "wapploca_cache_expiration_time":3600,
-  * "core.dispatch.headers": {"header-var":"header value"} // allow to add in the response the headers defined (in all calls)
 
 ## General Vars
   * "--":"Comment" //use this t write comments
