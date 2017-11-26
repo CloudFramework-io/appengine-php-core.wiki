@@ -14,7 +14,7 @@ A 'config.json' file is required in the document-root of the project. The follow
 ```
 ## Core Initial Vars
   * "core.dispatch.headers": {"header-var":"header value"} // allow to add in the response the headers defined (in all calls)
-  * "core.api.path":["/h/api"], // What are the urls considered as an api end-point
+  * "core.api.urls":["/h/api"], // What are the urls considered as an api end-point
   * "wapploca_api_url":"https://wapploca.org/h/api/wapploca",
   * "wapploca_cache_expiration_time":3600,
 
