@@ -1,5 +1,5 @@
 # Creating you own APIs
-CloudFrameWork focus its first objective to facilitate the creation of RESTFull APIs. The URL to access the API is:
+CloudFrameWork focus its first objective to facilitate the creation of RESTFull APIs. The default URL to access the API is:
 
 * /h/api/{endpoint} (for PHP endpoints)
 * /p/api/{endpoint} (for Python endpoints)
