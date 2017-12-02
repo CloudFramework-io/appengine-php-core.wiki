@@ -60,7 +60,7 @@ Here you can find some examples:
 "core.api.extra_path":"gs://{bucket}/dir", 
 "core.api.extra_path":"{{rootPath}}/dir/api", 
 ```
-If the End-point exists in both paths (**{{appPath}}/api** and **{{pathAPI}}**) **{{appPath}}/api** will be used.
+If the End-point exists in both paths (**{{appPath}}/api** and **{{core.api.extra_path}}**) **{{appPath}}/api** will be used.
 
 If you want to use an End-point from a bucket (gs://) don't forget to include in php.ini the directive:
 * google_app_engine.allow_include_gs_buckets = "{bucket}"
