@@ -45,12 +45,22 @@ You can use inside the values substitutions tags to be replaced before evaluatio
 * {{appPath}} = Path including {{webapp}}
 * {{confVar:{var}}} = get a config var previously assigned
 
+Example:
+`"core.api.extra_path":"{{rootPath}}/dir/api"`
 
 
 ## System Datastore spacename
   * "DataStoreSpaceName": "{name of your spacename by default}"
 
 This var is used to read/create Datastore info from methods like: `$this->core->security->getDSToken` or `$this->core->security->setDSToken`.
+
+## System DB Connection configuration
+  * "dbServer": "127.0.0.1",  // Server IP. If not defined default value in 127.0.0.1
+  * "dbPort": "3306",         // If not defined default value is 3306
+  * "dbSocket": "/path/socket", // If it has a value it will be used instead dbServer 
+  * "dbUser": "user",
+  * "dbPassword": "password",
+  * "dbName": "DATABASE_NAME",
 
 ## API Vars
 You can specify and extra path where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api**, if the End-point is not found you can specify an extra route with the config var **{{core.api.extra_path}}**
