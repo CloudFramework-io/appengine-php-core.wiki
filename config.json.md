@@ -53,12 +53,12 @@ You can use inside the values substitutions tags to be replaced before evaluatio
 This var is used to read/create Datastore info from methods like: `$this->core->security->getDSToken` or `$this->core->security->setDSToken`.
 
 ## API Vars
-You can specify where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api**, if the End-point is not found you can specify an extra route with the config var **{{pathAPI}}**
+You can specify and extra path where to find the API End-points PHP files. By default those files will be search in **{{appPath}}/api**, if the End-point is not found you can specify an extra route with the config var **{{core.api.extra_path}}**
 
 Here you can find some examples:
 ```
-"pathAPI":"gs://{bucket}/dir", 
-"pathAPI":"{{rootPath}}/dir/api", 
+"core.api.extra_path":"gs://{bucket}/dir", 
+"core.api.extra_path":"{{rootPath}}/dir/api", 
 ```
 If the End-point exists in both paths (**{{appPath}}/api** and **{{pathAPI}}**) **{{appPath}}/api** will be used.
 
