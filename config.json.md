@@ -87,6 +87,20 @@ If your are going to use TWIG templates you can render the templates in the file
     "twigCacheInMemory":false
   }
 ```
+# Menu Tags
+You can indicate for url-friendly-links what is the template and the logic associated. The structure is:
+```
+"menu: any comment": [
+    {"path":"path/you want to define","template":"name_of_template.(.php,.htm,.html,twig)","logic":"name_of_file.php","extravar1":"value"
+]
+```
+The elements in the menu are:
+* path: is the value of the path. i.e.: `"/", "/dir1/page", "/dir1/{*}`. The path does not support '.' symbol.
+* template: (optional if there is logic) is the file with the html or twig file. i.e.:`"file.html","file.html","file.php","file.htm.twig"
+* logic: (optional if there is template) is the file with the php logic. i.e.:`"file.php"
+
+
+    
 
 # Conditional Tags
 These are 'conditional' vars that only execute what is inside if the condition is true.
