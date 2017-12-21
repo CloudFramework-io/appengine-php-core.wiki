@@ -1,32 +1,32 @@
 ## Configure your localizations.
-All the localizations are stored in JSON files that you can create by yourself. The **path** where those JSON files will be stored has to be defined in `config.json` or by a `$this->core->config->set();` php call. The var is called:
+All the localizations are stored in JSON files that you can create by yourself. The **path** where those JSON files are stored can to be rewritten in `config.json` or by a `$this->core->config->set();` php call. The var is called:
 
-* localizeCachePath: the path has to be writable.
+* core.localization.cache_path: the path can to be rewritten. **By default the path: {{appPath}}/localize**
 
 An example in `config.json':
 ```
   "production: For Prod env.": {
-    "localizeCachePath":"gs://{google-bucket}/cache/localize"
+    "core.localization.cache_path":"gs://{google-bucket}/cache/localize"
   },
   "development: For dev env.": {
-    "localizeCachePath":"{{rootPath}}/buckets/tmp/cache/localize"
+    "core.localization.cache_path":"{{rootPath}}/buckets/tmp/cache/localize"
   }
 ```
 
 An example in php:  
 ```
 if($this->core->is->development())
-    $this->core->config->set('localizeCachePath', $this->core->system->root_path.'/buckets/tmp/cache/localize');
+    $this->core->config->set('core.localization.cache_path', $this->core->system->root_path.'/buckets/tmp/cache/localize');
 else
-    $this->core->config->set('localizeCachePath', 'gs://{google-bucket}/cache/localize');
+    $this->core->config->set('core.localization.cache_path', 'gs://{google-bucket}/cache/localize');
 ```
 
 Where {google-bucket} is the the name of the Google [bucket](https://cloud.google.com/storage/docs/creating-buckets) to store the info.
 
 ## Other config variables
-* `localizatonDefaultLang`: set the default lang for localization (in empty the default is 'en')
-* `localizatonAllowedLangs`: set what other languages are allowed (by default `empty` or string '{lang1},{lang2}')
-* `localizatonFieldParamName`: set the field allowed to change the language by URL
+* `core.localization.default_lang`: set the default lang for localization (in empty the default is 'en')
+* `core.localization.allowed_langs`: set what other languages are allowed (by default `empty` or string '{lang1},{lang2}')
+* `core.localization.param_name`: set the param name allowed to change the language by URL `?{core.localization.param_name}=es`
 
 # Using localization
 ## The language activated
