@@ -36,11 +36,11 @@ The localization is based on the language defined by  `$this->core->config->getL
 
 If you want to allow to change the lang by a parameter passed in a URL you have to define the name of the variable in: `localizatonFieldParamName`. An example in `config.json':
 ```
-    "localizatonFieldParamName":"lang"
+    "core.localization.param_name":"lang"
 ```
-If in a web page and you pass the variable, the system will execute `$this->core->config->setLang($_GET[$this->core->config->get('localizatonFieldParamName')])` and store the value in `_CloudFrameWorkLang_` session var: `$this->core->session->set('_CloudFrameWorkLang_', $_GET[$this->core->config->get('localizatonFieldParamName')]);`
+If in a web page and you pass the variable, the system will execute `$this->core->config->setLang($_GET[$this->core->config->get('localizatonFieldParamName')])` and store the value in `_CloudFrameWorkLang_` session var: `$this->core->session->set('_CloudFrameWorkLang_', $_GET[$this->core->config->get('core.localization.param_name')]);`
 
-Define `localizatonFieldParamName` implies that your app will active session capabilities. 
+Define `core.localization.param_name` implies that your app will active session capabilities. 
 
 ## Using localization in PHP
 The way to use localization in php we will use object `$this->core->localization`:
