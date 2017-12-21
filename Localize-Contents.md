@@ -54,7 +54,7 @@ To avoid reading JSON files in every call, those files are cached by default.
 
 ## Testing you localization environment
 * browse into: `http://localhost:{port}/h/api/_test?Localization` to see if the configuration is right.
-* if you have defined `localizatonFieldParamName` try passing `&{localizatonFieldParamName}={lang}`
+* if you have defined `core.localization.param_name` try passing `&{core.localization.param_name}={lang}`
 
 ## Special params in an URL;
 * **_reloadDics**: refresh dictionaries reading from the json files instead to read from cache. This is useful when you are developing and you have changed contents in the .json files
