@@ -12,7 +12,10 @@ class API extends RESTful
         // your code
     }
 ``` 
-
+### Allow CORS calls
+```
+        $this->sendCorsHeaders('GET,POST,PUT,DELETE'); // Allow AJAX connection
+```
 
 ### Initialize
 
