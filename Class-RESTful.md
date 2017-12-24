@@ -1,3 +1,19 @@
+This class controls the API `<code>` under CloudFrameWork. Your end points `<server-url>/{{confVar:core.api.urls}}/{end-point-name}` will be a php file written in `<document-root>/{{appPath}}/api/{end-point-name}.php` and the `<code>` structure will be:
+
+```
+<?php
+class API extends RESTful
+{
+    public function __codes() {
+        $this->addCodeLib('my-codes', 'my-codes-description',{3XX..5XX});
+        ...
+    }
+    public function main() {
+        // your code
+    }
+``` 
+
+
 ### Initialize
 
 Parameters: $core, $apiURL= '/h/api'
