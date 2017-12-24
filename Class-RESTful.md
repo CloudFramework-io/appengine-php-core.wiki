@@ -13,6 +13,9 @@ class API extends RESTful
     }
 ``` 
 ### Allow CORS calls
+`$this->sendCorsHeaders('{Allowed methods separated by ,}'[,'{origin, bu default *}']);`
+
+example:
 ```
         $this->sendCorsHeaders('GET,POST,PUT,DELETE'); // Allow AJAX connection
 ```
