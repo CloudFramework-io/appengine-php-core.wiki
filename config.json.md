@@ -14,6 +14,7 @@ A 'config.json' file is required in the document-root of the project. The follow
 ```
 ## Core Initial Vars
   * "core.dispatch.headers": {"header-var":"header value"} // allow to add in the response the headers defined (in all calls)
+  * "core.path.templates": "path to the routes", //by default is {{appPath}}/templates
   * "core.api.urls":["/h/api"], // What are the urls considered as an api end-point
   * "core.api.extra_path": "",  // Allow to define an extra path to find the php files for the end-points
   * "restful.logs.allowed_ips": "ip1,ip2", // It will show the logs in the output only for those ips
