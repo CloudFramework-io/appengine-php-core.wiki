@@ -17,15 +17,38 @@ Add the following `composer.json` to include this framework:
 
 ```
 * Execute: `php composer.phar install``
-* Modify app.yaml with:
+* Modify app.yaml and in handlers:
 
 ```
+handlers:
+
+# Root of the project
+- url: /$
+  script: vendor/cloudframework-io/appengine-php-core/src/dispatcher.php
+  secure: optional
+
+# Security about the read config json config vars.
+- url: /((.+|)config\.json)$
+  script: vendor/cloudframework-io/appengine-php-core/src/foo.json
+
+# Serve html & php  as script and /
+- url: /(.+\.(html|php))$
+  script: \1
+  secure: always
+  
 # Serve images as static resources.
-- url: /(.+\.(gif|png|jpg|css|ico|txt|htm|js|ttf|woff|woff2|etc|svg))$
+- url: /(.+\.(gif|png|jpg|css|ico|txt|htm|js|ttf|woff|eot|svg|woff2|json|html|xml|mp4|ogg|webm|m4v|3gp|pdf|otf))$
   static_files: \1
-  upload: .+\.(gif|png|jpg|css|ico|txt|htm|js|ttf|woff|woff2|etc|svg)$
+  upload: .+\.(gif|png|jpg|css|ico|txt|htm|js|ttf|woff|eot|svg|woff2|json|html|xml|mp4|ogg|webm|m4v|3gp|pdf|otf)$
   application_readable: true
   secure: optional
+
+- url: /(.*\.(twig))
+  mime_type: text/html
+  static_files:  \1
+  upload: static/(.*\.(twig))
+  secure: optional
+
 
 - url: /(.+)$
   script: vendor/cloudframework-io/appengine-php-core/src/dispatcher.php
