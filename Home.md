@@ -1,5 +1,7 @@
 Welcome to the appengine-php-core wiki! The framework created to develop amazing projects over Google Appengine and other platforms.
 
+We are assuming you have experience with [Google PHP Appengine](https://cloud.google.com/appengine/docs/standard/php/configuration-files)
+
 Add the following `composer.json` to include this framework:
 
 ```
@@ -17,7 +19,7 @@ Add the following `composer.json` to include this framework:
 
 ```
 * Execute: `php composer.phar install``
-* Modify app.yaml and in handlers:
+* Modify [app.yaml](https://cloud.google.com/appengine/docs/standard/php/config/appref) and in handlers:
 
 ```
 handlers:
