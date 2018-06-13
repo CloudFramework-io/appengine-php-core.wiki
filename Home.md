@@ -18,7 +18,7 @@ Add the following `composer.json` to include this framework:
 }
 
 ```
-* Execute: `php composer.phar install``
+* Execute: `php composer.phar install`
 * Modify [app.yaml](https://cloud.google.com/appengine/docs/standard/php/config/appref) and in handlers:
 
 ```
