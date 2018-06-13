@@ -76,7 +76,6 @@ This framework will help you in minutes to deploy your:
 * etc..
 
 Let's start.
+# [config.json](https://github.com/CloudFramework-io/appengine-php-core/wiki/config.json)
+This file will help you to configure, modify or add CloudframeWork Features. Take a look this file. Do not overwhelming because, first time it will be a mess for you. Step by Step
 
-# [Security](https://github.com/CloudFramework-io/appengine-php-core/wiki/Security)
-CloudFramework-io has different layers of security depending the purpose you are looking for. Let's describe the different methods you can implement in a very easy way. You have the following security methods:
-* Based in `Authorization` header: `$this->core->security->checkBasicAuthWithConfig()`
