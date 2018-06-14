@@ -13,7 +13,7 @@ class API extends RESTful
     }
 ``` 
 ### Allow CORS calls
-`$this->sendCorsHeaders('{Allowed methods separated by ,}'[,'{origin, bu default *}']);`
+`$this->sendCorsHeaders('{Allowed methods separated by ,}']);`
 
 example:
 ```
