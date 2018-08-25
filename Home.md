@@ -62,10 +62,7 @@ handlers:
 
 Now you need also to create `config.json`
 ```
-"webapp: Default dir of the webapp":"/webapp",
-"menu: public pages": [
-    {"path":"/test","logic":"test.php","template":"test.php"}
-  ]
+"webapp: Default dir of the webapp":"/app"
 ```
 It will specify your first test program looking the files inside <DocumentRoot>/webapp/logic/test.php and also will include the template <DocumentRoot>/webapp/template/test.php
 
