@@ -22,6 +22,9 @@ Add the following `composer.json` to include this framework:
 * Modify [app.yaml](https://cloud.google.com/appengine/docs/standard/php/config/appref) and in handlers:
 
 ```
+runtime: php55
+api_version: 1
+
 handlers:
 
 # Root of the project
