@@ -13,7 +13,7 @@ Add the following `composer.json` to include this framework:
   ],
   "require": {
     "cloudframework-io/appengine-php-core": "dev-master"
-  }
+  },
   "minimum-stability": "dev"
 }
 
