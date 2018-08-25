@@ -93,4 +93,5 @@ Each field also can have an optional attribute call 'validation' containing vali
 * `forcevalue:{value}`: always set this value to the field
 * `defaultvalue:{value}`: set this value to the field if it is `empty` and is not `optional`
 * `regex_match:{value}`: validate data based in the regular expression
+* `allownull`: allow null|empty values for a specific field
  
