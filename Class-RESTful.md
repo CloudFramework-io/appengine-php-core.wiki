@@ -49,3 +49,14 @@ Checks if method/s are supported.
 
 Excute a method if $method (name of the method) is defined.
 
+### checkFormParamsFromModel(&$model,$_check_all_fields=true)
+Allows to validate input data in `$this->formParams` based on a model of field validations.
+```
+$model = '{
+      "tipo_vivienda": {  "type": "string", "validation": "values:habitual,2avivienda,mejorar,agrupar" }
+      ,"valor": {  "type": "integer", "validation": "range:10000,100000000" }
+      }';
+$model_array = json_decode($model,true);
+if(!$this->checkFormParamsFromModel($model_array,false)) return;
+```
+
