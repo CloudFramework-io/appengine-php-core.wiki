@@ -71,6 +71,6 @@ or
 * **index**: specify that the property has to be indexed (apply for string types)
 * **{others_options}**: other options can be those specified in Validation Class to verify its content.
 
-## More info
+### More info
 * Google DataStore: [https://cloud.google.com/datastore/](https://cloud.google.com/datastore)
 * Field limits in data store: [https://cloud.google.com/datastore/docs/concepts/limits](https://cloud.google.com/datastore/docs/concepts/limits)
