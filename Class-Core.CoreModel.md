@@ -50,23 +50,27 @@ or
 ```
 
 **"<field_type>"** can be:
-* key: the automatic numeric key assigned by Datastore
-* keyname: a manual key assigned in the programming
-* string: String type. This string can be indexed in the options
-* integer: Integer type
-* float: Float type
-* list: array of values. Indexed by default
-* emails: Actually a list type but validating the emails in the programming
-* geo: Geo type
-* date: Actually a datetime UTC but transformed by the class
-* datetime: datetime UTC
-* datetimeiso: Actually a datetime UTC but transformed by the class
-* bool: Boolean type
-* boolean: alias of bool
-* json: Actually a no indexed string (max 1Mb) but treated as JSON
-* zip: Actually a no indexed string (max 1Mb) but zipped when it is stored
-* txt: Actually a no indexed string (max 1Mb) stored in plain txt
+* **key**: the automatic numeric key assigned by Datastore
+* **keyname**: a manual key assigned in the programming
+* **string**: String type. This string can be indexed in the options
+* **integer**: Integer type
+* **float**: Float type
+* **list**: array of values. Indexed by default
+* **emails**: Actually a list type but validating the emails in the programming
+* **geo**: Geo type
+* **date**: Actually a datetime UTC but transformed by the class
+* **datetime**: datetime UTC
+* **datetimeiso**: Actually a datetime UTC but transformed by the class
+* **bool**: Boolean type
+* **boolean**: alias of bool
+* **json**: Actually a no indexed string (max 1Mb) but treated as JSON
+* **zip**: Actually a no indexed string (max 1Mb) but zipped when it is stored
+* **txt**: Actually a no indexed string (max 1Mb) stored in plain txt
 
 **"<field_options>"** can not be present, but if it is you have to separate the options by '|' symbol:
-* index: specify that the property has to be indexed (apply for string types)
-* {others_options}: other options can be those specified in Validation Class to verify its content.
+* **index**: specify that the property has to be indexed (apply for string types)
+* **{others_options}**: other options can be those specified in Validation Class to verify its content.
+
+## More info
+* Google DataStore: [https://cloud.google.com/datastore/](https://cloud.google.com/datastore)
+* Field limits in data store: [https://cloud.google.com/datastore/docs/concepts/limits](https://cloud.google.com/datastore/docs/concepts/limits)
