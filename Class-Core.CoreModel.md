@@ -48,6 +48,7 @@ or
 }
 ```
 "<field_type>" can be:
+
 * key: the automatic numeric key assigned by Datastore
 * keyname: a manual key assigned in the programming
 * string: String type. This string can be indexed in the options
@@ -66,5 +67,6 @@ or
 * txt: Actually a no indexed string (max 1Mb) stored in plain txt
 
 "<field_options>" can not be present, but if it is you have to separate the options by '|' symbol:
+
 * index: specify that the property has to be indexed (apply for string types)
 * {others_options}: other options can be those specified in Validation Class to verify its content.
