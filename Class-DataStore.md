@@ -2,6 +2,10 @@
 This class has been created to handle DataStore entities in an easy way inside Google Platform.
 The source code can be found in: [/src/class/DataStore.php](https://github.com/CloudFramework-io/appengine-php-core/blob/master/src/class/DataStore.php).
 
+This class has been optimised for Google:
+* Google DataStore: [https://cloud.google.com/datastore/](https://cloud.google.com/datastore)
+* Field limits in data store: [https://cloud.google.com/datastore/docs/concepts/limits](https://cloud.google.com/datastore/docs/concepts/limits) 
+
 ## Creating a DataStore object
 You can create it through [Core.Models](https://github.com/CloudFramework-io/appengine-php-core/wiki/Class-Core.CoreModel)
 ```
